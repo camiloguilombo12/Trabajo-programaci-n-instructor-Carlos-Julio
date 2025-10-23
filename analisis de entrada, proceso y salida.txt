@@ -1,0 +1,166 @@
+PROGRAMACION SECUENCIAL
+
+1.AreaPerimetro
+Entrada: radio del círculo
+Proceso: se calcula el área como π * radio² y el perímetro como 2 * π * radio.
+Salida: muestra el área y el perímetro del círculo.
+
+2.CelsiusAfahrenheit
+Entrada: temperatura en grados Celsius
+Proceso: se convierte la temperatura a Fahrenheit con la fórmula (celsius * 9/5) + 32.
+Salida: muestra la temperatura en grados Fahrenheit.
+
+3. DosNumeros
+Entrada: dos números enteros 
+Proceso: se realizan las operaciones básicas entre los dos números (suma, resta, multiplicación y división).
+Salida: muestra los resultados de la suma, resta, multiplicación y división.
+
+4.Precio
+Entrada: precio del producto sin IVA 
+Proceso: se calcula el IVA (19%) como precio * 0.19 y luego el total con IVA como precio + IVA.
+Salida: muestra el valor final del producto con IVA incluido.
+
+5.Promedio
+Entrada: tres notas numéricas 
+Proceso: se calcula el promedio sumando las tres notas y dividiendo el resultado entre 3.
+Salida: muestra el promedio de las tres notas.
+
+PROGRAMACION CONDICIONAL
+
+1.Edad
+Entrada: edad de una persona 
+Proceso: se evalúa si la edad ingresada es mayor o igual a 18 para determinar si es mayor o menor de edad.
+Salida: muestra un mensaje indicando si la persona es mayor o menor de edad.
+
+2.Mayor
+Entrada: tres números enteros
+Proceso: se comparan los tres números para determinar cuál es el mayor. Si hay empate, muestra un mensaje indicándolo.
+Salida: muestra el número mayor o un mensaje si no hay un único número mayor.
+
+3.Notas
+Entrada: nota final del estudiante 
+Proceso: según el valor de la nota, se clasifica en una categoría:
+
+Mayor a 4.5 y menor que 5 → Excelente.
+
+Entre 3 y 4.5 → Buena.
+
+Menor que 3 → Insuficiente.
+Salida: muestra un mensaje con la categoría correspondiente a la nota ingresada.
+
+4.Pago
+Entrada: monto total a pagar
+Proceso: si el monto es mayor a 100,000, se aplica un descuento del 10%; de lo contrario, no se aplica ningún descuento.
+Salida: muestra el total a pagar con o sin descuento, según corresponda.
+
+5.ParOimpar
+Entrada: un número entero 
+Proceso: se verifica si el número es par o impar.
+Salida: muestra un mensaje indicando si el número es par o impar.
+
+
+PROGRAMACION CICLICA
+
+1. ContarPares
+Entrada:Cantidad de números a ingresar (int cantidad).
+Números enteros (int num).
+Proceso:Se leen varios números dentro de un ciclo for o while.
+Se evalúa cada número con la condición (num % 2 == 0) para saber si es par.
+Se cuenta cuántos números pares hay.
+Salida:Muestra la cantidad total de números pares ingresados.
+
+2. Notas
+Entrada:Cantidad de notas a registrar 
+Calificaciones numéricas 
+Proceso:Se usa un ciclo for para leer todas las notas.
+Se suman las notas dentro del ciclo.
+Se calcula el promedio dividiendo la suma entre la cantidad de notas.
+Salida:Muestra el promedio final de las notas ingresadas.
+
+3. Numeros
+Entrada:Cantidad de números o lista de números ingresados por el usuario.
+Proceso:Se almacenan los números en un arreglo.
+Se recorre el arreglo con un ciclo for para mostrar cada número.
+Salida:Muestra todos los números ingresados por el usuario.
+
+4. Suma
+Entrada:Cinco números enteros 
+Proceso:Se guardan los números en un arreglo.
+Se usa un ciclo for para sumar todos los valores.
+Salida:Muestra la suma total de los cinco números ingresados.
+
+5. Tablas
+Entrada:Número entero del cual se desea conocer la tabla 
+Proceso:Se usa un ciclo for para multiplicar el número por los valores del 1 al 10.
+Salida:Muestra la tabla de multiplicar completa del número ingresado.
+
+
+ARREGLOS
+
+1. Aprovadas
+Entrada: Cantidad de notas 
+Calificaciones numéricas 
+Proceso: Se almacenan las notas en un arreglo.
+Se recorre el arreglo con un ciclo para contar cuántas notas son mayores o iguales a 3.0 (aprobadas).
+Salida: Muestra la cantidad de notas aprobadas.
+
+2. Invertir
+Entrada: Cantidad de elementos del arreglo
+Valores numéricos ingresados por el usuario 
+Proceso: Se almacenan los números en un arreglo.
+Se usa un ciclo para recorrer el arreglo en orden inverso (desde el último elemento hasta el primero).
+Salida: Muestra los valores del arreglo en orden inverso.
+
+3. MaxMin
+Entrada: Cantidad de números 
+Valores numéricos ingresados por el usuario 
+Proceso: Se guardan los números en un arreglo.
+Se inicializan variables para el máximo y el mínimo.
+Mediante un ciclo se comparan todos los elementos del arreglo para encontrar el número mayor y el menor.
+Salida: Muestra el número máximo y el número mínimo del arreglo.
+
+4. PositivoNegativo
+Entrada: Cantidad de números 
+Valores numéricos ingresados .
+Proceso: Se almacenan los números en un arreglo.
+Se recorre el arreglo y se verifica con condicionales si cada número es positivo, negativo o cero.
+Se cuentan cuántos números hay de cada tipo.
+Salida: Muestra la cantidad de números positivos, negativos y ceros.
+
+5. Suma
+Entrada: Cantidad de elementos .
+Números enteros ingresados por el usuario .
+Proceso: Se guardan los números en un arreglo.
+Se recorre el arreglo con un ciclo sumando todos los elementos.
+Salida: Muestra la suma total de los números ingresados.
+
+
+POO
+
+1. Person
+entrada: nombre y edad
+proceso: logica para saber si es mayor de edad
+salida: edad y decir si es mayor o no
+
+
+2. CuentaBancaria
+entrada: nombre del titular y saldo
+proceso: logica para depositar, retirar y mostrar saldo
+salida: mostrar cuanto se deposito se retiro y que saldo quedo
+
+3. Rectangulo: 
+entrada: base y altura
+proceso: logica para calcular el area y el perimetro
+salida: mostrar cual es el area y el perimetro
+
+4: estudiante
+entrada: nombre y notas
+proceso: logica para sacar el promedio y decir si aprobo o no
+salida: promedio y decir si a aprovado
+
+5. producto
+entrada: nombre, precio y cantidad
+proceso: calcular total y aplicar un descuento
+salida: mostrar cuantos productos fueron comprados, el preco y cuanto queda con el descuento
+
+
